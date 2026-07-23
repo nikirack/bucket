@@ -10,3 +10,4 @@ scoop install nikirack/<appname>
 
 ## Apps
 [todo.tui](https://github.com/nikirack/todo.tui): A terminal-based [todo.txt](https://todotxt.org/) manager with a TUI
+[wutils](https://github.com/nikirack/wutils): A collection of Unix-style CLI utilities for Windows

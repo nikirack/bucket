@@ -1,0 +1,21 @@
+{
+    "version": "0.1.0",
+    "description": "A collection of Unix-style CLI utilities for Windows",
+    "homepage": "https://github.com/nikirack/wutils",
+    "license": "GPL-3.0",
+    "url": "https://github.com/nikirack/wutils/releases/download/v0.1.0/wutils-0.1.0-x86_64.zip",
+    "hash": "02a6451e471d099e51644351006689ef9b689505b2e44125d8897c1dea5fbead",
+    "bin": [
+        "base64.exe",
+        "touch.exe",
+        "which.exe",
+        "time.exe",
+        "sha256sum.exe"
+    ],
+    "checkver": {
+        "github": "https://github.com/nikirack/wutils"
+    },
+    "autoupdate": {
+        "url": "https://github.com/nikirack/wutils/releases/download/v$version/wutils-$version-x86_64.zip"
+    }
+}
